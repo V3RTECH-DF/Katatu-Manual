@@ -73,13 +73,7 @@
     { "id": "legal", "nome": "Legal", "secao": "consulta" }
   ],
   "primeirosPassos": ["primeiros-passos", "implantar-organizacao", "dar-perspectiva"],
-  "maisProcurados": [
-    "primeiros-passos",
-    "implantar-organizacao",
-    "2-gestor-recrutador",
-    "9-perguntas-frequentes",
-    "7-glossario"
-  ],
+  "maisProcurados": ["primeiros-passos", "implantar-organizacao", "dar-perspectiva", "9-perguntas-frequentes", "7-glossario"],
   "atalhos": [
     { "rotulo": "Primeiros passos", "slug": "primeiros-passos" },
     { "rotulo": "Novidades", "slug": "novidades" },

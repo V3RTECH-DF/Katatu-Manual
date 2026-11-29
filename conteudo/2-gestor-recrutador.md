@@ -1,6 +1,6 @@
 ---
 title: 2. Gestor ou Recrutador — Matriz Situada, Questionário de perfil e
-  Decisão (*Katatu Fit* e *Gap*)
+  Decisão (Katatu Fit e Gap)
 sidebar:
   label: Gestor ou Recrutador
 tema: decidir
