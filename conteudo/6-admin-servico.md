@@ -1,10 +1,12 @@
 ---
-title: 6. Administrador do Serviço
-nav_order: 7
-permalink: /6-admin-servico/
+title: 6. Administrador do Serviço — Licenças, Cópias Cifradas e Manutenção
+sidebar:
+  label: Administrador do Serviço
+tema: servico
+ordem: 1
+papeis:
+  - admin-servico
 ---
-
-# 6. Administrador do Serviço — Licenças, Cópias Cifradas e Manutenção
 
 ## Por que isto importa
 
@@ -12,6 +14,7 @@ Toda a operação crítica da plataforma — ativação do primeiro administrado
 
 ## Passo a passo
 
+:::passos
 1. **Inicialização única (`/entrar` → `/inauguracao`):** no primeiro acesso, entre com a credencial provisória. A aplicação encaminha para `/inauguracao`; informe os dados do primeiro administrador, troque a credencial provisória, pareie o MFA TOTP com o código do aplicativo autenticador e guarde os códigos de recuperação exibidos.
 
 2. **Licenciamento (`Sistema > Licença V3RLicense`):** insira a chave assinada (`ed25519`). Em caso de falha de rede com o servidor de licenças, a instalação opera por 14 dias em carência; após o vencimento, apenas a criação de novas vagas e campanhas é bloqueada (`402`), mantendo leitura e exportações 100% liberadas.
@@ -26,10 +29,11 @@ Toda a operação crítica da plataforma — ativação do primeiro administrado
    - Em **Alterar prazo**, o app recusa um prazo abaixo do mínimo legal. Mudar um prazo cancela o aviso já emitido, e é preciso emitir outro e esperar os 30 dias.
    - Se uma tabela falhar, as outras seguem, e a rodada fica registrada como falha parcial, nunca como sucesso.
 7. **Termos de Uso e Política de Privacidade (`/sistema/termos`):** publique cada versão nova dos documentos da plataforma. Cada versão nova pede o aceite de todas as pessoas no acesso seguinte. Enquanto a versão em vigor for o texto provisório, um aviso fica no topo da página. A versão final só deve ser publicada depois da revisão jurídica, e antes de liberar o Katatu a clientes.
+:::
 
 **Aviso persistente de segurança (`Sistema`):** o Katatu compara as proteções do banco com uma referência aprovada para verificar que as regras de acesso continuam íntegras. Só o superadmin vê a conferência. Exemplo fictício: com duas pendências, o título **Alerta de segurança** acompanha a mensagem “A conferência das proteções encontrou 2 alertas pendentes. Solicite a verificação técnica antes de continuar a operação. O aviso permanece até a correção ser registrada.”
 
 Se o painel não conseguir carregar os alertas, aparece: “Não foi possível conferir os alertas de segurança. Recarregue a página para tentar novamente.” Recarregue; se o erro continuar, solicite verificação técnica.
 
-![Painel do Sistema e Administração em desktop](../assets/capturas/manual-08-sistema-desktop.png)
-![Painel do Sistema e Administração no celular (375px)](../assets/capturas/manual-08-sistema-mobile.png)
+![Painel do Sistema e Administração em desktop](/assets/capturas/manual-08-sistema-desktop.png)
+![Painel do Sistema e Administração no celular (375px)](/assets/capturas/manual-08-sistema-mobile.png)

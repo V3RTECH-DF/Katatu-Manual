@@ -1,10 +1,12 @@
 ---
-title: 4. Consultoria de RH
-nav_order: 5
-permalink: /4-consultoria-rh/
+title: 4. Consultoria de RH — Carteiras de Clientes e Passagem de Bastão
+sidebar:
+  label: Consultoria de RH
+tema: consultoria
+ordem: 1
+papeis:
+  - consultoria
 ---
-
-# 4. Consultoria de RH — Carteiras de Clientes e Passagem de Bastão
 
 ## Por que isto importa
 
@@ -12,7 +14,9 @@ Consultorias de RH operam dezenas de processos simultâneos para empresas-client
 
 ## Passo a passo
 
+:::passos
 1. Em **Estrutura > Empresas-Clientes**, cadastre a empresa contratante ou marque a vaga como **Confidencial** (ocultando o nome real da contratante nos anúncios públicos).
 2. Convide o gestor da empresa contratante com o papel **`cliente_aprovador`**: ele acessa apenas a validação do briefing, os candidatos marcados com **Liberado na shortlist** no *Katatu Fit* e o plano *Katatu Gap* do contratado.
 3. Para incluir um candidato no **Banco de Talentos da Consultoria**, colete o consentimento específico e separado do candidato (distinto da inscrição na vaga única).
 4. Concluída a contratação, clique em **Emitir Passagem de Bastão Assinada** e entregue ou aplique o pacote na organização contratante: a Matriz Situada e o *Katatu Gap* chegam íntegros e prontos para o acompanhamento dos primeiros 90 dias.
+:::

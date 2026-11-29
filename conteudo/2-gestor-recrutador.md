@@ -1,10 +1,13 @@
 ---
-title: 2. Gestor ou Recrutador
-nav_order: 3
-permalink: /2-gestor-recrutador/
+title: 2. Gestor ou Recrutador — Matriz Situada, Questionário de perfil e
+  Decisão (*Katatu Fit* e *Gap*)
+sidebar:
+  label: Gestor ou Recrutador
+tema: decidir
+ordem: 1
+papeis:
+  - gestor
 ---
-
-# 2. Gestor ou Recrutador — Matriz Situada, Questionário de perfil e Decisão (*Katatu Fit* e *Gap*)
 
 ## Por que isto importa
 
@@ -27,11 +30,11 @@ Avaliações tradicionais falham porque usam descrições genéricas de cargo ("
 7. **Oficializar:** quando a Matriz estiver pronta, clique em **Oficializar**. Antes de confirmar, a janela lista o que será congelado: as competências com piso e pleno, os requisitos de elegibilidade, as etapas da trilha e as versões do catálogo em uso. Depois de oficializada, a Matriz não muda. Para corrigir, a revisão nasce como rascunho, e a oficializada continua valendo até lá.
 
 8. **Mudar várias Matrizes de uma vez:** na lista de Matrizes Situadas, marque as Matrizes e escolha **Acrescentar requisito**, **Tirar requisito** ou **Acrescentar etapa**. Antes de aplicar, a janela mostra quantas e quais vão mudar. Com **Oficializar as novas versões** marcada (é o padrão), cada Matriz oficializada ganha uma versão nova já oficializada; desmarcada, a versão nova fica em rascunho para você conferir. O rascunho aberto recebe a mudança direto. Fica de fora, com o motivo, a Matriz que já tem o mesmo código, não tem o requisito a tirar, está arquivada, já tem uma revisão em rascunho ou não tem a competência da etapa. O resultado mostra concluídas, recusadas e com falha.
-9. **Link do curso:** requisitos e etapas aceitam um **Link (opcional)**, só de um site da lista de domínios confiáveis da organização (Configurações da Organização › Privacidade). Na Matriz, no Gap e em Meu desenvolvimento, o link aparece como **Abrir em <site>** e abre em outra aba. Se o site sair da lista, o link deixa de abrir e a tela mostra só o nome do site.
+9. **Link do curso:** requisitos e etapas aceitam um **Link (opcional)**, só de um site da lista de domínios confiáveis da organização (Configurações da Organização › Privacidade). Na Matriz, no Gap e em Meu desenvolvimento, o link aparece como **Abrir em &lt;site&gt;** e abre em outra aba. Se o site sair da lista, o link deixa de abrir e a tela mostra só o nome do site.
 10. **Chamar para o questionário de perfil:** na Matriz, em **Avaliados**, o campo **Designar avaliado** chama uma pessoa, e **Designar os ocupantes deste cargo** chama de uma vez todas as pessoas que ocupam o cargo. A confirmação mostra quantas, e o resultado separa as chamadas, as que já estavam na lista e as recusadas, com o motivo. Na lista de Pessoas, a ação em lote **Abrir questionário de perfil** chama cada pessoa selecionada na Matriz em uso da função que ela ocupa. Nenhum e-mail sai nessa hora.
 
-![Tela de Matrizes Situadas nos 4 eixos em desktop](../assets/capturas/manual-03-matrizes-desktop.png)
-![Tela de Matrizes Situadas nos 4 eixos no celular (375px)](../assets/capturas/manual-03-matrizes-mobile.png)
+![Tela de Matrizes Situadas nos 4 eixos em desktop](/assets/capturas/manual-03-matrizes-desktop.png)
+![Tela de Matrizes Situadas nos 4 eixos no celular (375px)](/assets/capturas/manual-03-matrizes-mobile.png)
 
 ## 2.2 Analisar o *Katatu Fit* (4 Faixas Conjuntivas)
 
@@ -52,8 +55,8 @@ Abra **Decisão > Katatu Fit** na vaga desejada. O motor classifica cada pessoa 
 3. Caso o avaliado possua cursos em **Meus dados e formação** (aba Trajetória) que cubram itens da trilha sugerida, marque ou aceite as equivalências individualmente ou em lote pela `ListaComAcoes`.
 4. Confirmada a posse, o registro transita imediatamente do **Modo A (Seleção)** para o **Modo B (Acompanhamento de 90 Dias)** e habilita o registro de notas semanais de evolução (`declarado -> observado`) e o **Balanço de 90 Dias**.
 
-![Mesa de decisão Katatu Fit e Katatu Gap em desktop](../assets/capturas/manual-04-decisao-desktop.png)
-![Mesa de decisão Katatu Fit e Katatu Gap no celular (375px)](../assets/capturas/manual-04-decisao-mobile.png)
+![Mesa de decisão Katatu Fit e Katatu Gap em desktop](/assets/capturas/manual-04-decisao-desktop.png)
+![Mesa de decisão Katatu Fit e Katatu Gap no celular (375px)](/assets/capturas/manual-04-decisao-mobile.png)
 
 ## 2.4 Acompanhar a pessoa depois da posse
 

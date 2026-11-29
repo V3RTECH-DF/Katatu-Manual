@@ -1,10 +1,10 @@
 ---
 title: "Começando: implantar o Katatu na sua organização"
-nav_order: 1.1
-permalink: /implantar-organizacao/
+tema: comecar
+ordem: 2
+papeis:
+  - admin-organizacao
 ---
-
-# Começando: implantar o Katatu na sua organização
 
 Este guia é para quem recebeu o convite de **administração** de uma organização e vai deixá-la pronta do zero: identidade, estrutura, catálogo, voluntários, Matrizes e os primeiros questionários de perfil. Você não precisa ter feito nada antes no Katatu.
 
@@ -83,8 +83,8 @@ Os nomes de pessoas são todos fictícios: **Ana Ribeiro** administra o Girassol
 5. Digite o **código de 6 dígitos** que chega ao seu e-mail. Ele vale **10 minutos**. Esse segundo passo existe só para contas administrativas: colaboradores entram apenas com a senha.
 6. Confirme. A tela avisa: "Convite aceito. Você agora é a pessoa administradora da organização."
 
-![Tela de verificação em duas etapas, com o campo do código de 6 dígitos enviado por e-mail](../assets/capturas/manual-11-implantar-codigo-desktop.png)
-![Tela de verificação em duas etapas, no celular (375px)](../assets/capturas/manual-11-implantar-codigo-375.png)
+![Tela de verificação em duas etapas, com o campo do código de 6 dígitos enviado por e-mail](/assets/capturas/manual-11-implantar-codigo-desktop.png)
+![Tela de verificação em duas etapas, no celular (375px)](/assets/capturas/manual-11-implantar-codigo-375.png)
 
 **Dica:** você pode trocar o código por e-mail por um aplicativo autenticador depois. Ele é mais forte e não depende da entrega do e-mail. Essa troca fica em **Meu Perfil**.
 
@@ -95,8 +95,8 @@ Os nomes de pessoas são todos fictícios: **Ana Ribeiro** administra o Girassol
 - **O convite venceu ou já foi usado.** Peça à equipe da V3RTECH um convite novo.
 - **O código não chega.** Veja a pasta de spam e aguarde alguns minutos.
 
-![Tela de aceite do convite de administração](../assets/capturas/manual-11-implantar-convite-desktop.png)
-![Tela de aceite do convite de administração, no celular (375px)](../assets/capturas/manual-11-implantar-convite-375.png)
+![Tela de aceite do convite de administração](/assets/capturas/manual-11-implantar-convite-desktop.png)
+![Tela de aceite do convite de administração, no celular (375px)](/assets/capturas/manual-11-implantar-convite-375.png)
 
 ## Etapa 2: o assistente Configurar a organização
 
@@ -106,8 +106,8 @@ Os nomes de pessoas são todos fictícios: **Ana Ribeiro** administra o Girassol
 
 Ao entrar pela primeira vez como administração de uma organização nova, o assistente abre sozinho.
 
-![Início da administração, com a lista Primeiros passos](../assets/capturas/manual-12-real-60-inicio-desktop.png)
-![Início da administração, com a lista Primeiros passos, no celular (375px)](../assets/capturas/manual-12-real-60-inicio-375.png) Depois, ele fica na lista **Primeiros passos**, no Início, com um link para cada passo.
+![Início da administração, com a lista Primeiros passos](/assets/capturas/manual-12-real-60-inicio-desktop.png)
+![Início da administração, com a lista Primeiros passos, no celular (375px)](/assets/capturas/manual-12-real-60-inicio-375.png) Depois, ele fica na lista **Primeiros passos**, no Início, com um link para cada passo.
 
 | Passo | Para que serve no Girassol | Depende de |
 | :--- | :--- | :--- |
@@ -128,8 +128,8 @@ Ao entrar pela primeira vez como administração de uma organização nova, o as
 
 **Armadilha:** pular um passo não o faz sumir da lista. Ele continua pendente, e os passos que dependem dele ficam bloqueados.
 
-![Assistente Configurar o grupo, com 5 dos 8 passos feitos e a lista de passos à esquerda, no computador](../assets/capturas/manual-12-real-72-configurar-grupo-desktop.png)
-![Assistente Configurar o grupo, com 5 dos 8 passos feitos, no celular (375px)](../assets/capturas/manual-12-real-72-configurar-grupo-375.png)
+![Assistente Configurar o grupo, com 5 dos 8 passos feitos e a lista de passos à esquerda, no computador](/assets/capturas/manual-12-real-72-configurar-grupo-desktop.png)
+![Assistente Configurar o grupo, com 5 dos 8 passos feitos, no celular (375px)](/assets/capturas/manual-12-real-72-configurar-grupo-375.png)
 
 ## Etapa 3: identidade, vocabulário e dados do grupo
 
@@ -151,8 +151,8 @@ Ao entrar pela primeira vez como administração de uma organização nova, o as
 
 **Dica:** salve a identidade antes de começar a estrutura.
 
-![Aba Pessoas e questionário de perfil, com chefia direta e dilemas do questionário](../assets/capturas/manual-12-real-76-config-pessoas-desktop.png)
-![Aba Pessoas e questionário de perfil, com chefia direta e dilemas do questionário, no celular (375px)](../assets/capturas/manual-12-real-76-config-pessoas-375.png) Os nomes escolhidos aqui aparecem em todas as telas seguintes.
+![Aba Pessoas e questionário de perfil, com chefia direta e dilemas do questionário](/assets/capturas/manual-12-real-76-config-pessoas-desktop.png)
+![Aba Pessoas e questionário de perfil, com chefia direta e dilemas do questionário, no celular (375px)](/assets/capturas/manual-12-real-76-config-pessoas-375.png) Os nomes escolhidos aqui aparecem em todas as telas seguintes.
 
 **Armadilha:** o vocabulário muda as telas, mas não a planilha de importação, os e-mails nem as páginas públicas. Nessas, continuam valendo os nomes padrão (Unidade e Cargo). Na planilha, use esses nomes nos cabeçalhos.
 
@@ -183,14 +183,14 @@ Ao entrar pela primeira vez como administração de uma organização nova, o as
 - **Campo obrigatório vazio.** A tela aponta o campo. Preencha e salve de novo.
 - **Endereço de site não aceito no texto.** Não cole endereços nos textos comuns. Use o campo de domínio confiável.
 
-![Aba Identidade, com cores, contraste e vocabulário do grupo](../assets/capturas/manual-12-real-76-config-identidade-desktop.png)
-![Aba Identidade, com cores, contraste e vocabulário do grupo, no celular (375px)](../assets/capturas/manual-12-real-76-config-identidade-375.png)
+![Aba Identidade, com cores, contraste e vocabulário do grupo](/assets/capturas/manual-12-real-76-config-identidade-desktop.png)
+![Aba Identidade, com cores, contraste e vocabulário do grupo, no celular (375px)](/assets/capturas/manual-12-real-76-config-identidade-375.png)
 
-![Aba Dados e contato, com razão social, CNPJ e contato verificado](../assets/capturas/manual-12-real-76-config-dados-desktop.png)
-![Aba Dados e contato, com razão social, CNPJ e contato verificado, no celular (375px)](../assets/capturas/manual-12-real-76-config-dados-375.png)
+![Aba Dados e contato, com razão social, CNPJ e contato verificado](/assets/capturas/manual-12-real-76-config-dados-desktop.png)
+![Aba Dados e contato, com razão social, CNPJ e contato verificado, no celular (375px)](/assets/capturas/manual-12-real-76-config-dados-375.png)
 
-![Aba Privacidade, com o controlador dos dados](../assets/capturas/manual-12-real-76-config-privacidade-desktop.png)
-![Aba Privacidade, com o controlador dos dados, no celular (375px)](../assets/capturas/manual-12-real-76-config-privacidade-375.png)
+![Aba Privacidade, com o controlador dos dados](/assets/capturas/manual-12-real-76-config-privacidade-desktop.png)
+![Aba Privacidade, com o controlador dos dados, no celular (375px)](/assets/capturas/manual-12-real-76-config-privacidade-375.png)
 
 ## Etapa 4: estrutura, áreas e funções
 
@@ -224,11 +224,11 @@ Ao entrar pela primeira vez como administração de uma organização nova, o as
 - **Queda de conexão na leitura.** A tela tenta de novo sozinha, uma vez. Se falhar, toque em **Ler** de novo.
 - **Item descartado.** A prévia diz o motivo. Ajuste o texto e leia de novo.
 
-![Árvore de áreas do Girassol](../assets/capturas/manual-12-real-63-estrutura-areas-desktop.png)
-![Árvore de áreas do Girassol, no celular (375px)](../assets/capturas/manual-12-real-63-estrutura-areas-375.png)
+![Árvore de áreas do Girassol](/assets/capturas/manual-12-real-63-estrutura-areas-desktop.png)
+![Árvore de áreas do Girassol, no celular (375px)](/assets/capturas/manual-12-real-63-estrutura-areas-375.png)
 
-![Área selecionada, com as funções e os ocupantes](../assets/capturas/manual-12-real-63b-area-funcoes-ocupantes-desktop.png)
-![Área selecionada, com as funções e os ocupantes, no celular (375px)](../assets/capturas/manual-12-real-63b-area-funcoes-ocupantes-375.png)
+![Área selecionada, com as funções e os ocupantes](/assets/capturas/manual-12-real-63b-area-funcoes-ocupantes-desktop.png)
+![Área selecionada, com as funções e os ocupantes, no celular (375px)](/assets/capturas/manual-12-real-63b-area-funcoes-ocupantes-375.png)
 
 ## Etapa 5: catálogo, com competências, modelos de função e trilhas
 
@@ -328,14 +328,14 @@ Para muitos itens, use o botão **Importar** na tela de Catálogo, no tipo que v
 | Código repetido na trilha. | Dê um código diferente a cada etapa. |
 | Prazo sugerido: inteiro de 1 a 3650 dias. | Informe um número inteiro de dias. |
 
-![Lista de referenciais da organização inteira, com as abas Referenciais, Modelos de cargo e Trilhas, no computador](../assets/capturas/manual-12-real-68-catalogo-referenciais-desktop.png)
-![Lista de referenciais da organização inteira, no celular (375px)](../assets/capturas/manual-12-real-68-catalogo-referenciais-375.png)
+![Lista de referenciais da organização inteira, com as abas Referenciais, Modelos de cargo e Trilhas, no computador](/assets/capturas/manual-12-real-68-catalogo-referenciais-desktop.png)
+![Lista de referenciais da organização inteira, no celular (375px)](/assets/capturas/manual-12-real-68-catalogo-referenciais-375.png)
 
-![Lista de modelos de função](../assets/capturas/manual-12-real-69-catalogo-modelos-desktop.png)
-![Lista de modelos de função, no celular (375px)](../assets/capturas/manual-12-real-69-catalogo-modelos-375.png)
+![Lista de modelos de função](/assets/capturas/manual-12-real-69-catalogo-modelos-desktop.png)
+![Lista de modelos de função, no celular (375px)](/assets/capturas/manual-12-real-69-catalogo-modelos-375.png)
 
-![Lista de trilhas](../assets/capturas/manual-12-real-70-catalogo-trilhas-desktop.png)
-![Lista de trilhas, no celular (375px)](../assets/capturas/manual-12-real-70-catalogo-trilhas-375.png)
+![Lista de trilhas](/assets/capturas/manual-12-real-70-catalogo-trilhas-desktop.png)
+![Lista de trilhas, no celular (375px)](/assets/capturas/manual-12-real-70-catalogo-trilhas-375.png)
 
 ## Etapa 6: voluntários nas suas funções
 
@@ -360,8 +360,8 @@ No primeiro passo da importação, escolha o modo:
 
 **Armadilha:** o aviso não chega à pessoa sozinho. Se você não mandar a mensagem, ela recebe só o e-mail do convite, que sai quando você confirma **Convidar**.
 
-![Janela Convidar, no computador, com o aviso sugerido, a caixa da mensagem editável e os botões Copiar mensagem de aviso e Convidar](../assets/capturas/manual-11-implantar-convite-mensagem-desktop.png)
-![Janela Convidar, no celular (375px), com o aviso sugerido e o botão Copiar mensagem de aviso](../assets/capturas/manual-11-implantar-convite-mensagem-375.png)
+![Janela Convidar, no computador, com o aviso sugerido, a caixa da mensagem editável e os botões Copiar mensagem de aviso e Convidar](/assets/capturas/manual-11-implantar-convite-mensagem-desktop.png)
+![Janela Convidar, no celular (375px), com o aviso sugerido e o botão Copiar mensagem de aviso](/assets/capturas/manual-11-implantar-convite-mensagem-375.png)
 
 ### 6.2 Conferir a prévia
 
@@ -388,8 +388,8 @@ Cada função nasce com uma posição. Quando há mais de um assistente numa tro
 - **Nome ou área não encontrados.** A unidade e o cargo são procurados pelo nome exato. Copie o nome como está na tela de Estrutura.
 - **E-mail repetido na mesma pessoa, com o mesmo cargo.** A linha repetida é ignorada. Use duas linhas só para cargos diferentes.
 
-![Lista de Pessoas com cadastros sem acesso, papel previsto e convites pendentes](../assets/capturas/manual-12-real-61-voluntarios-lista-desktop.png)
-![Lista de Pessoas com cadastros sem acesso, papel previsto e convites pendentes, no celular (375px)](../assets/capturas/manual-12-real-61-voluntarios-lista-375.png)
+![Lista de Pessoas com cadastros sem acesso, papel previsto e convites pendentes](/assets/capturas/manual-12-real-61-voluntarios-lista-desktop.png)
+![Lista de Pessoas com cadastros sem acesso, papel previsto e convites pendentes, no celular (375px)](/assets/capturas/manual-12-real-61-voluntarios-lista-375.png)
 
 > **Captura pendente:** prévia da importação de planilha de voluntários (antes de confirmar), em desktop e em 375px. Arquivos previstos: manual-11-implantar-voluntarios-previa-desktop.png e manual-11-implantar-voluntarios-previa-375.png.
 
@@ -401,8 +401,8 @@ Cada função nasce com uma posição. Quando há mais de um assistente numa tro
 
 **Onde fica:** **Matrizes Situadas › Nova Matriz**.
 
-![Lista de Matrizes Situadas, com os contadores de rascunhos, oficializadas em uso e arquivadas, no computador](../assets/capturas/manual-12-real-65-matrizes-lista-desktop.png)
-![Lista de Matrizes Situadas, com os contadores de rascunhos, oficializadas em uso e arquivadas, no celular (375px)](../assets/capturas/manual-12-real-65-matrizes-lista-375.png)
+![Lista de Matrizes Situadas, com os contadores de rascunhos, oficializadas em uso e arquivadas, no computador](/assets/capturas/manual-12-real-65-matrizes-lista-desktop.png)
+![Lista de Matrizes Situadas, com os contadores de rascunhos, oficializadas em uso e arquivadas, no celular (375px)](/assets/capturas/manual-12-real-65-matrizes-lista-375.png)
 
 ### 7.1 Criar a Matriz
 
@@ -442,17 +442,17 @@ Na lista de Matrizes, marque as que vão mudar e escolha **Acrescentar requisito
 - **Matriz já tem o mesmo código.** Ela fica de fora da mudança em lote. Abra a Matriz e ajuste à mão.
 - **Matriz arquivada ou com revisão em rascunho.** Ela também fica de fora, com o motivo na lista.
 
-![Conversa guiada da Matriz Situada](../assets/capturas/manual-12-real-71a-matriz-conversa-desktop.png)
-![Conversa guiada da Matriz Situada, no celular (375px)](../assets/capturas/manual-12-real-71a-matriz-conversa-375.png)
+![Conversa guiada da Matriz Situada](/assets/capturas/manual-12-real-71a-matriz-conversa-desktop.png)
+![Conversa guiada da Matriz Situada, no celular (375px)](/assets/capturas/manual-12-real-71a-matriz-conversa-375.png)
 
-![Competências da Matriz, com piso do dia 1 e pleno](../assets/capturas/manual-12-real-71b-matriz-competencias-desktop.png)
-![Competências da Matriz, com piso do dia 1 e pleno, no celular (375px)](../assets/capturas/manual-12-real-71b-matriz-competencias-375.png)
+![Competências da Matriz, com piso do dia 1 e pleno](/assets/capturas/manual-12-real-71b-matriz-competencias-desktop.png)
+![Competências da Matriz, com piso do dia 1 e pleno, no celular (375px)](/assets/capturas/manual-12-real-71b-matriz-competencias-375.png)
 
-![Requisitos de elegibilidade da Matriz](../assets/capturas/manual-12-real-71c-matriz-elegibilidade-desktop.png)
-![Requisitos de elegibilidade da Matriz, no celular (375px)](../assets/capturas/manual-12-real-71c-matriz-elegibilidade-375.png)
+![Requisitos de elegibilidade da Matriz](/assets/capturas/manual-12-real-71c-matriz-elegibilidade-desktop.png)
+![Requisitos de elegibilidade da Matriz, no celular (375px)](/assets/capturas/manual-12-real-71c-matriz-elegibilidade-375.png)
 
-![Trilha de aprendizagem sugerida pela Matriz](../assets/capturas/manual-12-real-71d-matriz-trilha-desktop.png)
-![Trilha de aprendizagem sugerida pela Matriz, no celular (375px)](../assets/capturas/manual-12-real-71d-matriz-trilha-375.png)
+![Trilha de aprendizagem sugerida pela Matriz](/assets/capturas/manual-12-real-71d-matriz-trilha-desktop.png)
+![Trilha de aprendizagem sugerida pela Matriz, no celular (375px)](/assets/capturas/manual-12-real-71d-matriz-trilha-375.png)
 
 ## Etapa 8: quem responde a quem, papéis e calendário
 
@@ -462,8 +462,8 @@ Na lista de Matrizes, marque as que vão mudar e escolha **Acrescentar requisito
 
 O organograma já mostra a linha de cada função. Confira que ela está certa, por exemplo:
 
-![Aba Rede, do grupo, sem ligações ainda e com o campo para convidar outro grupo](../assets/capturas/manual-12-real-64-rede-desktop.png)
-![Aba Rede, do grupo, sem ligações ainda, no celular (375px)](../assets/capturas/manual-12-real-64-rede-375.png)
+![Aba Rede, do grupo, sem ligações ainda e com o campo para convidar outro grupo](/assets/capturas/manual-12-real-64-rede-desktop.png)
+![Aba Rede, do grupo, sem ligações ainda, no celular (375px)](/assets/capturas/manual-12-real-64-rede-375.png)
 
 | Função | Responde a |
 | :--- | :--- |
@@ -483,8 +483,8 @@ O Katatu traz quatro papéis prontos:
 
 No Girassol, a Diretora Presidente ficou com a Administração, e o Diretor Administrativo com os documentos legais.
 
-![Aba Papéis, com os quatro papéis prontos](../assets/capturas/manual-12-real-62-papeis-desktop.png)
-![Aba Papéis, com os quatro papéis prontos, no celular (375px)](../assets/capturas/manual-12-real-62-papeis-375.png)
+![Aba Papéis, com os quatro papéis prontos](/assets/capturas/manual-12-real-62-papeis-desktop.png)
+![Aba Papéis, com os quatro papéis prontos, no celular (375px)](/assets/capturas/manual-12-real-62-papeis-375.png)
 
 **Dica:** defina os papéis antes do convite. Quando você convida, a pessoa entra já com o papel que você escolheu.
 
@@ -499,8 +499,8 @@ As campanhas de avaliação só podem ser disparadas dentro de uma janela do cal
 
 **Armadilha:** cadastrar a janela não dispara nada. Nenhum e-mail sai, e nenhuma avaliação começa até alguém disparar a campanha dentro da janela.
 
-![Calendário de ciclos com as janelas de 180º e 360º](../assets/capturas/manual-12-real-66-calendario-ciclos-desktop.png)
-![Calendário de ciclos com as janelas de 180º e 360º, no celular (375px)](../assets/capturas/manual-12-real-66-calendario-ciclos-375.png)
+![Calendário de ciclos com as janelas de 180º e 360º](/assets/capturas/manual-12-real-66-calendario-ciclos-desktop.png)
+![Calendário de ciclos com as janelas de 180º e 360º, no celular (375px)](/assets/capturas/manual-12-real-66-calendario-ciclos-375.png)
 
 ## Etapa 9: papel previsto e convites em lote
 
@@ -510,7 +510,7 @@ As campanhas de avaliação só podem ser disparadas dentro de uma janela do cal
 
 1. Em **Pessoas e papéis › Pessoas**, marque as pessoas que estão cadastradas sem acesso.
 2. Escolha **Mais ações em lote › Definir papel previsto** e escolha o papel de cada grupo, por exemplo **Gestor da Unidade** para os chefes de tropa.
-3. A lista mostra "Previsto: <papel>" em cada linha. Nenhum e-mail saiu.
+3. A lista mostra "Previsto: &lt;papel&gt;" em cada linha. Nenhum e-mail saiu.
 4. Quando estiver tudo conferido, marque as pessoas e escolha **Mais ações em lote › Convidar**.
 5. Na janela de confirmação, leia o resumo: quantas pessoas recebem cada papel. Confirme.
 
@@ -528,8 +528,8 @@ As campanhas de avaliação só podem ser disparadas dentro de uma janela do cal
 - **E-mail de convite não chegou.** Peça para olhar o spam. Se não estiver lá, reenvie o convite.
 - **Quem recusou o convite.** Pode ser convidado outra vez, por item ou em lote, como descrito em [5. Administrador da Organização](/5-admin-organizacao/).
 
-![Lista de Pessoas com três selecionados e o menu de ações em lote](../assets/capturas/manual-12-real-61b-voluntarios-lote-desktop.png)
-![Lista de Pessoas com três selecionados e o menu de ações em lote, no celular (375px)](../assets/capturas/manual-12-real-61b-voluntarios-lote-375.png)
+![Lista de Pessoas com três selecionados e o menu de ações em lote](/assets/capturas/manual-12-real-61b-voluntarios-lote-desktop.png)
+![Lista de Pessoas com três selecionados e o menu de ações em lote, no celular (375px)](/assets/capturas/manual-12-real-61b-voluntarios-lote-375.png)
 
 ## Etapa 10: abrir os questionários de perfil
 
@@ -565,8 +565,8 @@ As campanhas de avaliação só podem ser disparadas dentro de uma janela do cal
 - **"Esta pessoa já tem outro questionário de perfil ativo nesta Matriz."** O questionário que está valendo continua. Use o existente.
 - **Pessoa recusada na chamada em lote.** A tela diz o motivo. Em geral, falta de área ou de função no cadastro.
 
-![Seção Avaliados da Matriz, com Designar avaliado e Designar os ocupantes deste cargo](../assets/capturas/manual-12-real-71e-matriz-avaliados-desktop.png)
-![Seção Avaliados da Matriz, com Designar avaliado e Designar os ocupantes deste cargo, no celular (375px)](../assets/capturas/manual-12-real-71e-matriz-avaliados-375.png)
+![Seção Avaliados da Matriz, com Designar avaliado e Designar os ocupantes deste cargo](/assets/capturas/manual-12-real-71e-matriz-avaliados-desktop.png)
+![Seção Avaliados da Matriz, com Designar avaliado e Designar os ocupantes deste cargo, no celular (375px)](/assets/capturas/manual-12-real-71e-matriz-avaliados-375.png)
 
 ## Etapa 11: primeira leitura no Katatu Mapa
 
@@ -586,8 +586,8 @@ As campanhas de avaliação só podem ser disparadas dentro de uma janela do cal
 
 **Armadilha:** áreas pequenas somam na área de cima, para que ninguém seja identificado. Não se assuste se uma área não aparecer separada.
 
-![Katatu Mapa consolidado por área](../assets/capturas/manual-12-real-67-katatu-mapa-desktop.png)
-![Katatu Mapa consolidado por área, no celular (375px)](../assets/capturas/manual-12-real-67-katatu-mapa-375.png)
+![Katatu Mapa consolidado por área](/assets/capturas/manual-12-real-67-katatu-mapa-desktop.png)
+![Katatu Mapa consolidado por área, no celular (375px)](/assets/capturas/manual-12-real-67-katatu-mapa-375.png)
 
 ## O que vem depois
 

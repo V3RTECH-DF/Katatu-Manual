@@ -1,10 +1,10 @@
 ---
-title: Enviar um relato ou sugestão
-nav_order: 9
-permalink: /8-feedback/
+title: Enviar um relato ou sugestão, com anexos
+sidebar:
+  label: Enviar um relato ou sugestão
+tema: ajuda
+ordem: 1
 ---
-
-# Enviar um relato ou sugestão, com anexos
 
 ## Por que isto importa
 
@@ -12,6 +12,7 @@ Um relato que diz em qual tela você estava, o que fez e o que aconteceu permite
 
 ## Passo a passo
 
+:::passos
 1. Toque em **Feedback**, no topo da tela. Se você não consegue passar da tela de entrada, use **Problemas para entrar? Envie um feedback**, no canto inferior esquerdo.
 2. Em **Categoria**, escolha **Sugestão**, **Problema**, **Elogio**, **Depoimento** ou **Dúvida**.
 3. Escreva o relato no campo de descrição: em qual tela você estava, o que fez e o que esperava que acontecesse.
@@ -21,6 +22,7 @@ Um relato que diz em qual tela você estava, o que fez e o que aconteceu permite
    - **PDF:** o Katatu não consegue limpar os dados escondidos de um PDF. Ao anexá-lo, aparece uma caixa de confirmação de risco com este texto: "Este PDF pode conter dados pessoais escondidos (como nome do autor e datas) e será enviado à equipe de suporte. Se possível, envie uma captura de tela no lugar. Assumo a responsabilidade pelo envio." Leia e marque a caixa.
 5. Se você estiver fora do sistema, informe o seu **e-mail**, para receber a resposta.
 6. Toque em **Enviar Feedback**. Enquanto houver um PDF sem a caixa marcada, o botão fica desabilitado e nada é enviado.
+:::
 
 ## Exemplo concreto
 

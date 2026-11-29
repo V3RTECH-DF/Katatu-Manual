@@ -1,10 +1,10 @@
 ---
 title: "Recebi um convite: guia do colaborador"
-nav_order: 1.2
-permalink: /primeiros-passos/
+tema: comecar
+ordem: 1
+papeis:
+  - colaborador
 ---
-
-# Recebi um convite: guia do colaborador
 
 Este guia é para quem recebeu um convite do Katatu e nunca usou o sistema. Ele segue a ordem da tela: do e-mail do convite até o retrato que fica só com você.
 
@@ -51,11 +51,11 @@ A senha que você escolhe é a sua forma de entrar nas próximas vezes. Guarde-a
 
 **Exemplo.** Ana Ribeiro, voluntária do Grupo Escoteiro Girassol (nome fictício), abre o convite no celular, toca em **Criar a minha conta**, digita o nome completo e uma senha de 12 caracteres ou mais, e toca em **Criar conta e continuar**. Na mesma hora chega às boas-vindas.
 
-![Tela Crie a sua conta, no computador, no Passo 1 de 3, com os campos Nome completo e Senha](../assets/capturas/manual-14-convite-criar-conta-desktop.png)
-![Tela Crie a sua conta, no celular (375px), no Passo 1 de 3](../assets/capturas/manual-14-convite-criar-conta-375.png)
+![Tela Crie a sua conta, no computador, no Passo 1 de 3, com os campos Nome completo e Senha](/assets/capturas/manual-14-convite-criar-conta-desktop.png)
+![Tela Crie a sua conta, no celular (375px), no Passo 1 de 3](/assets/capturas/manual-14-convite-criar-conta-375.png)
 
-![Tela de boas-vindas, no computador, no Passo 2 de 3, com o que é o Katatu e o que esperam de você](../assets/capturas/manual-14-convite-boas-vindas-desktop.png)
-![Tela de boas-vindas, no celular (375px), no Passo 2 de 3](../assets/capturas/manual-14-convite-boas-vindas-375.png)
+![Tela de boas-vindas, no computador, no Passo 2 de 3, com o que é o Katatu e o que esperam de você](/assets/capturas/manual-14-convite-boas-vindas-desktop.png)
+![Tela de boas-vindas, no celular (375px), no Passo 2 de 3](/assets/capturas/manual-14-convite-boas-vindas-375.png)
 
 **Dica:** se você já tem conta no Katatu, toque em **Entre por aqui**, no alto do formulário, em vez de criar outra. A tela não cria uma conta repetida.
 
@@ -65,13 +65,13 @@ A senha que você escolhe é a sua forma de entrar nas próximas vezes. Guarde-a
 
 - **Senha curta.** A tela mostra, sob o campo, "A senha deve possuir de 12 a 256 caracteres.". Escreva uma senha maior e toque de novo. Um erro de senha não gasta o link.
 
-![Tela Crie a sua conta com a senha curta e a mensagem em vermelho sob o campo, no computador](../assets/capturas/manual-14-convite-senha-curta-desktop.png)
-![Tela Crie a sua conta com a senha curta, no celular (375px)](../assets/capturas/manual-14-convite-senha-curta-375.png)
+![Tela Crie a sua conta com a senha curta e a mensagem em vermelho sob o campo, no computador](/assets/capturas/manual-14-convite-senha-curta-desktop.png)
+![Tela Crie a sua conta com a senha curta, no celular (375px)](/assets/capturas/manual-14-convite-senha-curta-375.png)
 
 - **Link que não vale mais.** A tela diz "Este link não vale mais" e explica: o link vence, só pode ser usado uma vez e deixa de valer se o convite for cancelado ou reenviado. Se o convite ainda estiver valendo, a mesma tela oferece **Pedir um código por e-mail**: use esse botão e siga a seção 2.1. Se você já tem conta, toque em **Já tenho conta: entrar**. Se nada disso resolver, peça à organização um convite novo.
 
-![Tela Este link não vale mais, no computador, com os botões Pedir um código por e-mail e Já tenho conta: entrar](../assets/capturas/manual-14-convite-link-vencido-desktop.png)
-![Tela Este link não vale mais, no celular (375px)](../assets/capturas/manual-14-convite-link-vencido-375.png)
+![Tela Este link não vale mais, no computador, com os botões Pedir um código por e-mail e Já tenho conta: entrar](/assets/capturas/manual-14-convite-link-vencido-desktop.png)
+![Tela Este link não vale mais, no celular (375px)](/assets/capturas/manual-14-convite-link-vencido-375.png)
 
 **Quando não aparece o botão Criar a minha conta.** Em dois casos o e-mail não traz o botão, e você entra pelo código, como descrito na seção 2.1: quando o convite dá papel de gestão e quando a organização está em quarentena. Nesses casos, não adianta procurar o link antigo.
 
@@ -87,11 +87,11 @@ Use este caminho quando o e-mail não trouxer o botão **Criar a minha conta**, 
 
 **Exemplo.** Ana Ribeiro, voluntária do Grupo Escoteiro Girassol (nome fictício), recebe o convite na caixa de entrada. Toca em **Aceitar o convite**, digita o e-mail onde recebeu a mensagem, toca em **Receber o código**, copia o código que chegou em seguida e toca em **Entrar**. Pronto: está dentro do app.
 
-![Tela Você recebeu um convite, no computador, com o campo do e-mail e o botão Receber o código](../assets/capturas/manual-10-primeiros-passos-convite-email-desktop.png)
-![Tela Você recebeu um convite, no celular (375px), com o campo do e-mail](../assets/capturas/manual-10-primeiros-passos-convite-email-375.png)
+![Tela Você recebeu um convite, no computador, com o campo do e-mail e o botão Receber o código](/assets/capturas/manual-10-primeiros-passos-convite-email-desktop.png)
+![Tela Você recebeu um convite, no celular (375px), com o campo do e-mail](/assets/capturas/manual-10-primeiros-passos-convite-email-375.png)
 
-![Tela com o campo Código recebido por e-mail, no computador](../assets/capturas/manual-10-primeiros-passos-convite-codigo-desktop.png)
-![Tela com o campo Código recebido por e-mail, no celular (375px)](../assets/capturas/manual-10-primeiros-passos-convite-codigo-375.png)
+![Tela com o campo Código recebido por e-mail, no computador](/assets/capturas/manual-10-primeiros-passos-convite-codigo-desktop.png)
+![Tela com o campo Código recebido por e-mail, no celular (375px)](/assets/capturas/manual-10-primeiros-passos-convite-codigo-375.png)
 
 ### Se o código não chegar
 
@@ -107,7 +107,7 @@ A tela mostra esta mensagem: "Código incorreto, convite vencido ou já utilizad
 
 Confira, nessa ordem: se você está usando o código mais recente (o último e-mail que chegou); se o código tem 6 dígitos e nenhum espaço; se ele ainda está dentro dos 60 minutos. Se nada disso resolver, o convite pode ter vencido ou já ter sido usado. Peça um convite novo à organização.
 
-![Tela com a mensagem de código incorreto ou convite vencido, no celular (375px)](../assets/capturas/manual-10-primeiros-passos-convite-codigo-errado-375.png)
+![Tela com a mensagem de código incorreto ou convite vencido, no celular (375px)](/assets/capturas/manual-10-primeiros-passos-convite-codigo-errado-375.png)
 
 **Dica:** digite o código logo depois de receber, sem sair da página. Se você sair, é só voltar a **Usar outro e-mail** e pedir de novo.
 
@@ -144,11 +144,11 @@ Na lista **Estes são os convites que esperam por esta conta**, cada convite tem
 
 **Quando dá errado:** se a janela não mostrar a lista e aparecer "Não foi possível mostrar o aviso agora", feche a janela e tente de novo mais tarde. Não aceite às cegas.
 
-![Janela O que Grupo Escoteiro Girassol passa a ver, no celular (375px), com as opções Decidir depois, Recusar o convite e Confirmar e continuar](../assets/capturas/manual-10-primeiros-passos-aviso-vinculo-375.png)
-![Janela O que Grupo Escoteiro Girassol passa a ver, no computador, com os dados visíveis e as opções Recusar o convite, Decidir depois e Confirmar e continuar](../assets/capturas/manual-10-primeiros-passos-aviso-vinculo-desktop.png)
+![Janela O que Grupo Escoteiro Girassol passa a ver, no celular (375px), com as opções Decidir depois, Recusar o convite e Confirmar e continuar](/assets/capturas/manual-10-primeiros-passos-aviso-vinculo-375.png)
+![Janela O que Grupo Escoteiro Girassol passa a ver, no computador, com os dados visíveis e as opções Recusar o convite, Decidir depois e Confirmar e continuar](/assets/capturas/manual-10-primeiros-passos-aviso-vinculo-desktop.png)
 
-![Lista Estes são os convites que esperam por esta conta, no computador](../assets/capturas/manual-10-primeiros-passos-convite-lista-desktop.png)
-![Lista Estes são os convites que esperam por esta conta, no celular (375px)](../assets/capturas/manual-10-primeiros-passos-convite-lista-375.png)
+![Lista Estes são os convites que esperam por esta conta, no computador](/assets/capturas/manual-10-primeiros-passos-convite-lista-desktop.png)
+![Lista Estes são os convites que esperam por esta conta, no celular (375px)](/assets/capturas/manual-10-primeiros-passos-convite-lista-375.png)
 
 ### Termos de Uso e Política de Privacidade
 
@@ -170,9 +170,9 @@ Depois de entrar, veja o **Início**. Há dois jeitos de chegar ao questionário
 
 Você também pode abrir **Meu questionário de perfil** pelo menu. No computador, ele fica na barra lateral à esquerda. No celular, toque no ícone de menu (☰), no canto superior direito.
 
-![Cartão Questionários de perfil para responder, no Início, com um questionário não iniciado](../assets/capturas/manual-10-primeiros-passos-coletas-para-responder-desktop.png)
-![Início do app no computador, com o cartão Minha participação](../assets/capturas/manual-10-primeiros-passos-inicio-desktop.png)
-![Início do app no celular (375px), com o cartão Minha participação](../assets/capturas/manual-10-primeiros-passos-inicio-375.png)
+![Cartão Questionários de perfil para responder, no Início, com um questionário não iniciado](/assets/capturas/manual-10-primeiros-passos-coletas-para-responder-desktop.png)
+![Início do app no computador, com o cartão Minha participação](/assets/capturas/manual-10-primeiros-passos-inicio-desktop.png)
+![Início do app no celular (375px), com o cartão Minha participação](/assets/capturas/manual-10-primeiros-passos-inicio-375.png)
 
 **Dica:** se você tem mais de um questionário, todos aparecem na página **Questionários de perfil**, cada um com o nome e a área. Abra o que você reconhece.
 
@@ -184,15 +184,15 @@ Você também pode abrir **Meu questionário de perfil** pelo menu. No computado
 
 O questionário tem três etapas: **Trajetória**, **Perguntas** e **Situações**. Cada uma mostra o tempo estimado: cerca de 8 minutos na Trajetória, cerca de 5 nas Perguntas e cerca de 7 nas Situações, e o questionário inteiro leva cerca de 20 minutos. O tempo é o mesmo para todas as pessoas e não mede o seu desempenho. Você pode parar e continuar depois, e as respostas ficam salvas a cada passo.
 
-![Início do questionário de perfil, no computador, com o tempo total (cerca de 20 min), as três etapas e o tempo de cada uma](../assets/capturas/manual-17-questionario-inicio-desktop.png)
-![Início do questionário de perfil, no celular (375px), com o tempo total e as etapas Trajetória, Perguntas e Situações](../assets/capturas/manual-17-questionario-inicio-375.png)
+![Início do questionário de perfil, no computador, com o tempo total (cerca de 20 min), as três etapas e o tempo de cada uma](/assets/capturas/manual-17-questionario-inicio-desktop.png)
+![Início do questionário de perfil, no celular (375px), com o tempo total e as etapas Trajetória, Perguntas e Situações](/assets/capturas/manual-17-questionario-inicio-375.png)
 
 ### Antes de começar
 
 Em algumas organizações, a primeira tela do questionário é um aviso: "Nesta organização, a chefia direta no organograma pode ver o seu nome junto das suas respostas. As demais pessoas veem só dados consolidados. Leia com calma antes de responder." Depois de ler, toque em **Li o aviso e quero começar**.
 
-![Aviso Antes de começar, no computador, com o texto sobre a chefia direta e o botão Li o aviso e quero começar](../assets/capturas/manual-10-primeiros-passos-aviso-chefia-desktop.png)
-![Aviso Antes de começar, no celular (375px)](../assets/capturas/manual-10-primeiros-passos-aviso-chefia-375.png)
+![Aviso Antes de começar, no computador, com o texto sobre a chefia direta e o botão Li o aviso e quero começar](/assets/capturas/manual-10-primeiros-passos-aviso-chefia-desktop.png)
+![Aviso Antes de começar, no celular (375px)](/assets/capturas/manual-10-primeiros-passos-aviso-chefia-375.png)
 
 ### Sua trajetória
 
@@ -217,8 +217,8 @@ Depois toque em **Ler o texto** e confirme os itens reconhecidos. Se nada for re
 
 **Exemplo.** Ana escreve duas linhas: "Formação: Licenciatura em Pedagogia — USP (2015)" e "Curso: Mediação de conflitos — Escola X". Toca em **Ler o texto**, confirma a formação e descarta o curso, porque ele já está no certificado que ela tem. A trajetória fica só com o que ela confirmou.
 
-![Etapa Trajetória, no computador, com o passo 1 de 3, o tempo de cerca de 8 min e o início do campo Sua trajetória](../assets/capturas/manual-10-primeiros-passos-trajetoria-desktop.png)
-![Etapa Trajetória, no celular (375px), com o passo 1 de 3 e o tempo de cerca de 8 min](../assets/capturas/manual-10-primeiros-passos-trajetoria-375.png)
+![Etapa Trajetória, no computador, com o passo 1 de 3, o tempo de cerca de 8 min e o início do campo Sua trajetória](/assets/capturas/manual-10-primeiros-passos-trajetoria-desktop.png)
+![Etapa Trajetória, no celular (375px), com o passo 1 de 3 e o tempo de cerca de 8 min](/assets/capturas/manual-10-primeiros-passos-trajetoria-375.png)
 
 **Dica:** o currículo do Lattes ou do LinkedIn não é lido a partir do endereço da página. Abra o currículo no navegador, use **Imprimir › Salvar como PDF** e envie o arquivo.
 
@@ -240,8 +240,8 @@ As perguntas são cartões, um de cada vez. Cada cartão tem o contador "Pergunt
 
 Antes da pergunta de interesses, o questionário mostra o aviso **Antes de continuar**, explicando quem vê os seus interesses e as suas escolhas nas situações. Toque em **Entendi, continuar** para seguir.
 
-![Etapa Perguntas, no computador, com a Pergunta 1 de 8, Horas por semana, o campo vazio e o botão Confirmar e seguir](../assets/capturas/manual-17-questionario-perguntas-desktop.png)
-![Etapa Perguntas, no celular (375px), com a Pergunta 1 de 8, o tempo por etapa e os botões de revisão](../assets/capturas/manual-17-questionario-perguntas-375.png)
+![Etapa Perguntas, no computador, com a Pergunta 1 de 8, Horas por semana, o campo vazio e o botão Confirmar e seguir](/assets/capturas/manual-17-questionario-perguntas-desktop.png)
+![Etapa Perguntas, no celular (375px), com a Pergunta 1 de 8, o tempo por etapa e os botões de revisão](/assets/capturas/manual-17-questionario-perguntas-375.png)
 
 **Dica:** responda as situações como você age, não como acha que deveria agir. A resposta sincera é a única que ajuda a organização a encaixar você.
 
@@ -265,11 +265,11 @@ Ao tocar em **Concluir**, o app pergunta **Concluir o questionário de perfil?**
 
 Ao concluir, o app mostra o bloco **O que acontece agora**, com três partes: **O que você fez** (as respostas não mudam mais), **Quem vê o quê** e **E agora** (você não precisa fazer mais nada). Logo abaixo do bloco está o seu **Retrato de Atuação**. O Retrato é montado só com as suas respostas, sem nota e sem comparação com outras pessoas. Você pode baixá-lo em PDF pelo botão **Baixar em PDF**.
 
-![Bloco O que acontece agora, ao concluir o questionário de perfil, no computador](../assets/capturas/manual-10-primeiros-passos-concluir-desktop.png)
-![Bloco O que acontece agora, ao concluir o questionário de perfil, no celular (375px)](../assets/capturas/manual-10-primeiros-passos-concluir-375.png)
+![Bloco O que acontece agora, ao concluir o questionário de perfil, no computador](/assets/capturas/manual-10-primeiros-passos-concluir-desktop.png)
+![Bloco O que acontece agora, ao concluir o questionário de perfil, no celular (375px)](/assets/capturas/manual-10-primeiros-passos-concluir-375.png)
 
-![Seu Retrato de Atuação, no computador, logo abaixo do bloco O que acontece agora](../assets/capturas/manual-12-real-73b-retrato-desktop.png)
-![Seu Retrato de Atuação, no celular (375px)](../assets/capturas/manual-12-real-73b-retrato-375.png)
+![Seu Retrato de Atuação, no computador, logo abaixo do bloco O que acontece agora](/assets/capturas/manual-12-real-73b-retrato-desktop.png)
+![Seu Retrato de Atuação, no celular (375px)](/assets/capturas/manual-12-real-73b-retrato-375.png)
 
 Quem vê o quê:
 
@@ -277,8 +277,8 @@ Quem vê o quê:
 - **O gestor imediato** recebe só o aviso de que você concluiu o questionário, sem as respostas.
 - **Quem decide sobre o cargo** vê os seus interesses e as suas escolhas nas situações, como o aviso antes das perguntas mostrou.
 
-![Seu Retrato de Atuação, no computador, com as primeiras seções](../assets/capturas/manual-10-primeiros-passos-retrato-desktop.png)
-![Seu Retrato de Atuação, no celular (375px)](../assets/capturas/manual-10-primeiros-passos-retrato-375.png)
+![Seu Retrato de Atuação, no computador, com as primeiras seções](/assets/capturas/manual-10-primeiros-passos-retrato-desktop.png)
+![Seu Retrato de Atuação, no celular (375px)](/assets/capturas/manual-10-primeiros-passos-retrato-375.png)
 
 ## 6. Meu Perfil: sua trajetória e seus dados
 
@@ -300,8 +300,8 @@ Quem vê o quê:
 
 **Apagar:** apagar um item também apaga o arquivo do certificado, na hora. Não existe lixeira para isso.
 
-![Meu Perfil, aba Trajetória, com o currículo e a trajetória](../assets/capturas/manual-12-real-75-perfil-trajetoria-desktop.png)
-![Meu Perfil, aba Trajetória, com o currículo e a trajetória, no celular (375px)](../assets/capturas/manual-12-real-75-perfil-trajetoria-375.png)
+![Meu Perfil, aba Trajetória, com o currículo e a trajetória](/assets/capturas/manual-12-real-75-perfil-trajetoria-desktop.png)
+![Meu Perfil, aba Trajetória, com o currículo e a trajetória, no celular (375px)](/assets/capturas/manual-12-real-75-perfil-trajetoria-375.png)
 
 ### 6.2 Trocar o e-mail de acesso
 
@@ -320,8 +320,8 @@ Se o seu e-mail mudou, troque o endereço de entrada em **Meu Perfil › Conta**
 
 **Se você perdeu o acesso ao e-mail antigo:** sem ele, não há como abrir o link. Peça à administração da organização para trocar o seu e-mail de acesso. Se você participa de mais de uma organização, a administração orienta a procurar o suporte da plataforma.
 
-![Meu Perfil, aba Conta, com a seção E-mail de acesso](../assets/capturas/manual-12-real-74-perfil-conta-desktop.png)
-![Meu Perfil, aba Conta, com a seção E-mail de acesso, no celular (375px)](../assets/capturas/manual-12-real-74-perfil-conta-375.png)
+![Meu Perfil, aba Conta, com a seção E-mail de acesso](/assets/capturas/manual-12-real-74-perfil-conta-desktop.png)
+![Meu Perfil, aba Conta, com a seção E-mail de acesso, no celular (375px)](/assets/capturas/manual-12-real-74-perfil-conta-375.png)
 
 ## 7. Instalar o app e a faixa de nova versão
 
@@ -351,8 +351,8 @@ Toque em **Feedback**, no topo da tela. Se você não consegue passar da tela de
 
 **Armadilha:** anexe só o trecho que mostra o problema. Um documento com CPF ou dados de outras pessoas vai para a equipe de suporte.
 
-![Janela Enviar feedback, no computador, com as categorias, a mensagem, os anexos e a autorização de contato](../assets/capturas/manual-12-real-77-feedback-desktop.png)
-![Janela Enviar feedback, no celular (375px)](../assets/capturas/manual-12-real-77-feedback-375.png)
+![Janela Enviar feedback, no computador, com as categorias, a mensagem, os anexos e a autorização de contato](/assets/capturas/manual-12-real-77-feedback-desktop.png)
+![Janela Enviar feedback, no celular (375px)](/assets/capturas/manual-12-real-77-feedback-375.png)
 
 ## 9. Sobre o Katatu
 
@@ -362,9 +362,9 @@ Toque em **Feedback**, no topo da tela. Se você não consegue passar da tela de
 
 A janela tem duas abas: **Sobre o Katatu**, com o que é o Katatu, para que o grupo vai usar, o que se espera de você e o que acontece depois; e **Novidades**, com as mudanças de cada versão. Para fechar, toque em **Fechar** ou aperte **Esc**. O foco volta ao link que abriu a janela.
 
-![Janela Sobre, no computador, com as abas Sobre o Katatu e Novidades e o texto do grupo](../assets/capturas/manual-10-primeiros-passos-sobre-desktop.png)
-![Janela Sobre, no celular (375px)](../assets/capturas/manual-10-primeiros-passos-sobre-375.png)
-![Menu do celular aberto, com o item Sobre o Katatu no fim da lista](../assets/capturas/manual-10-primeiros-passos-sobre-menu-375.png)
+![Janela Sobre, no computador, com as abas Sobre o Katatu e Novidades e o texto do grupo](/assets/capturas/manual-10-primeiros-passos-sobre-desktop.png)
+![Janela Sobre, no celular (375px)](/assets/capturas/manual-10-primeiros-passos-sobre-375.png)
+![Menu do celular aberto, com o item Sobre o Katatu no fim da lista](/assets/capturas/manual-10-primeiros-passos-sobre-menu-375.png)
 
 **Armadilha:** a janela Sobre não é o aviso do vínculo. Ela não mostra o que o grupo passa a ver dos seus dados: isso fica na janela **O que ... passa a ver**, descrita na seção 3.
 

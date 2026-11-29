@@ -1,0 +1,105 @@
+{
+  "nome": "Katatu",
+  "descricao": "Manual do usuário do Katatu: desenho situado de funções, Katatu Fit, Katatu Gap, Cofre de Conformidade e Katatu Mapa.",
+  "dominio": "docs.katatu.com.br",
+  "inicial": "K",
+  "logo": { "horizontal": "/assets/katatu-logo.svg", "horizontalEscuro": "/assets/katatu-logo-escuro.svg" },
+  "cores": { "marca": "#005500", "destaque": "#005500", "tinta": "#0b280b" },
+  "copyright": "© 2026 V3RTECH.",
+  "suporte": {
+    "rotulo": "Falar com o suporte",
+    "texto": "Dúvida sobre este manual ou sobre o Katatu? Fale com a equipe técnica da V3RTECH. A dúvida vira melhoria neste manual.",
+    "url": "mailto:suporte@v3rtech.com.br?subject=Katatu%3A%20d%C3%BAvida%20sobre%20o%20manual",
+    "feedback": "mailto:suporte@v3rtech.com.br?subject=Manual%20Katatu%3A%20{titulo}&body=P%C3%A1gina%3A%20{url}%0A%0AO%20que%20faltou%3A%20"
+  },
+  "textoBusca": "Procure pelo que você quer fazer — “criar a minha conta”, “Faixa 3”, “convidar pessoas”.",
+  "papeis": [
+    {
+      "id": "colaborador",
+      "nome": "Fui convidado ou respondo avaliações",
+      "descricao": "Entra por convite, responde o questionário de perfil, dá perspectiva ou avalia sem conta.",
+      "icone": "pessoa",
+      "rotuloCaminho": "Ver o caminho de quem foi convidado",
+      "inicio": "primeiros-passos"
+    },
+    {
+      "id": "gestor",
+      "nome": "Sou gestor ou recrutador",
+      "descricao": "Monta a Matriz Situada, lê o Katatu Fit, aprova posse e acompanha o Gap e a sucessão.",
+      "icone": "casa",
+      "rotuloCaminho": "Ver o caminho de quem decide",
+      "inicio": "2-gestor-recrutador"
+    },
+    {
+      "id": "conformidade",
+      "nome": "Cuido da conformidade",
+      "descricao": "Opera o Cofre de Conformidade com base legal prévia.",
+      "icone": "livro",
+      "inicio": "3-conformidade-diretoria"
+    },
+    {
+      "id": "consultoria",
+      "nome": "Atendo várias empresas (consultoria de RH)",
+      "descricao": "Trabalha com carteiras de clientes e passagem de bastão assinada.",
+      "icone": "predio",
+      "inicio": "4-consultoria-rh"
+    },
+    {
+      "id": "admin-organizacao",
+      "nome": "Administro uma organização",
+      "descricao": "Implanta o Katatu, configura estrutura, IA, pessoas, papéis e privacidade.",
+      "icone": "engrenagem",
+      "rotuloCaminho": "Ver o caminho de quem administra",
+      "inicio": "implantar-organizacao"
+    },
+    {
+      "id": "admin-servico",
+      "nome": "Administro o serviço",
+      "descricao": "Cuida de licenças, cópias cifradas e manutenção da plataforma.",
+      "icone": "chave",
+      "inicio": "6-admin-servico"
+    }
+  ],
+  "temas": [
+    { "id": "comecar", "nome": "Começar", "secao": "comecar" },
+    { "id": "participar", "nome": "Participar e responder", "descricao": "Convite, questionário de perfil, perspectiva e avaliação sem conta.", "secao": "temas" },
+    { "id": "decidir", "nome": "Matriz, decisão e campanhas", "descricao": "Matriz Situada, Katatu Fit, Gap, Mapa e vagas.", "secao": "temas" },
+    { "id": "conformidade", "nome": "Conformidade", "descricao": "Cofre de Conformidade segregado.", "secao": "temas" },
+    { "id": "consultoria", "nome": "Consultoria de RH", "descricao": "Carteiras de clientes e passagem de bastão.", "secao": "temas" },
+    { "id": "administrar", "nome": "Administrar a organização", "descricao": "Estrutura, IA, pessoas, papéis e governança LGPD.", "secao": "temas" },
+    { "id": "servico", "nome": "Administrar o serviço", "descricao": "Licenças, cópias cifradas e manutenção.", "secao": "temas" },
+    { "id": "ajuda", "nome": "Ajuda e app", "descricao": "Enviar relato, instalar o app e a faixa de nova versão.", "secao": "temas" },
+    { "id": "consulta", "nome": "Consulta", "secao": "consulta" },
+    { "id": "legal", "nome": "Legal", "secao": "consulta" }
+  ],
+  "primeirosPassos": ["primeiros-passos", "implantar-organizacao", "dar-perspectiva"],
+  "maisProcurados": [
+    "primeiros-passos",
+    "implantar-organizacao",
+    "2-gestor-recrutador",
+    "9-perguntas-frequentes",
+    "7-glossario"
+  ],
+  "atalhos": [
+    { "rotulo": "Primeiros passos", "slug": "primeiros-passos" },
+    { "rotulo": "Novidades", "slug": "novidades" },
+    { "rotulo": "Perguntas frequentes", "slug": "9-perguntas-frequentes" }
+  ],
+  "legal": [{ "rotulo": "Privacidade, Termos e LGPD", "slug": "privacidade-termos-e-lgpd" }],
+  "sinonimos": [
+    ["convite", "criar a minha conta", "primeiro acesso", "cadastro"],
+    ["Matriz", "Matriz Situada", "cargo", "função", "vaga"],
+    ["Katatu Fit", "aderência", "faixa"],
+    ["Katatu Gap", "plano de compensação", "primeiros 90 dias", "amortecedor"],
+    ["Piso", "mínimo no primeiro dia"],
+    ["Pleno", "esperado", "nível esperado"],
+    ["perspectiva", "opinião", "pedido de perspectiva"],
+    ["avaliação", "campanha", "autoavaliação"],
+    ["Cofre de Conformidade", "certidão", "ECA", "TST"],
+    ["LGPD", "privacidade", "dados pessoais", "exclusão de dados"],
+    ["chave de IA", "BYOK", "inteligência artificial"],
+    ["Mapa", "sucessão", "risco estrutural"],
+    ["papel", "permissão", "perfil de acesso"],
+    ["feedback", "relato", "sugestão"]
+  ]
+}

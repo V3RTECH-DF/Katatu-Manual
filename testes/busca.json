@@ -1,0 +1,8 @@
+[
+  { "termo": "criar a minha conta", "espera": "/primeiros-passos/", "ate": 3, "porque": "o convite leva ao passo de criar a conta" },
+  { "termo": "faixa 3", "espera": "/2-gestor-recrutador/", "ate": 3, "porque": "a aprovação de posse na Faixa 3 está na página do gestor" },
+  { "termo": "amortecedor", "espera": "/2-gestor-recrutador/", "ate": 5, "porque": "o amortecedor é exigido na Faixa 3" },
+  { "termo": "chave de IA", "espera": "/5-admin-organizacao/", "ate": 3, "porque": "a chave própria de IA (BYOK) é configurada pela administração da organização" },
+  { "termo": "instalar aplicativo", "espera": "/instalar-app/", "ate": 3, "porque": "a página de instalar o app" },
+  { "termo": "avaliacao sem conta", "espera": "/dar-avaliacao/", "ate": 3, "porque": "sem acento acha a página de avaliar sem conta" }
+]

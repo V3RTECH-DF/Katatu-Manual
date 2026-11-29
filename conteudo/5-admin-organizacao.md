@@ -1,10 +1,12 @@
 ---
-title: 5. Administrador da Organização
-nav_order: 6
-permalink: /5-admin-organizacao/
+title: 5. Administrador da Organização — Estrutura, IA e Governança LGPD
+sidebar:
+  label: Administrador da Organização
+tema: administrar
+ordem: 1
+papeis:
+  - admin-organizacao
 ---
-
-# 5. Administrador da Organização — Estrutura, IA e Governança LGPD
 
 ## Por que isto importa
 
@@ -38,7 +40,7 @@ Cada passo mostra para que serve, o que você vai precisar e o caminho mais curt
 
 ## Catálogo: competências, modelos de cargo e trilhas
 
-O catálogo é onde a organização descreve o que se espera de cada função. Ele alimenta o restante do Katatu: sem ele, cada Matriz precisa ser montada competência por competência, a trilha não tem o que sugerir e o plano dos primeiros 90 dias fica sem passos. Cadastre uma vez e reaproveite em todos os cargos que precisam da mesma competência. Os termos estão explicados no [Glossário](../7-glossario/).
+O catálogo é onde a organização descreve o que se espera de cada função. Ele alimenta o restante do Katatu: sem ele, cada Matriz precisa ser montada competência por competência, a trilha não tem o que sugerir e o plano dos primeiros 90 dias fica sem passos. Cadastre uma vez e reaproveite em todos os cargos que precisam da mesma competência. Os termos estão explicados no [Glossário](/7-glossario/).
 
 ### Para que serve cada um e como se ligam
 
@@ -303,11 +305,11 @@ No passo 1, escolha o modo:
 - **Convidar:** cada pessoa recebe um e-mail para entrar e usar o Katatu. Nome, unidade e papel inicial são opcionais. O papel inicial só vale para quem administra os papéis e nunca dá mais poder do que o seu.
 - **Cadastrar sem acesso:** nenhum e-mail sai. Nome e e-mail são obrigatórios. Unidade, cargo e papel inicial são opcionais. O papel de quem foi cadastrado sem acesso só passa a valer no convite, depois.
 
-**Convidar quem foi cadastrado sem acesso, com o papel:** em **Pessoas e papéis**, aba **Pessoas**, marque as pessoas (ou use a ação da linha) e escolha **Convidar**. A confirmação traz **Papel ao aceitar**: o padrão de membro ou um papel que você pode conceder. **Gestor da Unidade** vale na unidade do cadastro de cada pessoa (o chefe da Tropa X vira gestor da Tropa X). Quem está sem unidade no cadastro fica de fora do lote, com o motivo, e os demais seguem. A lista mostra "Ao aceitar: <papel>", e reenviar ou renovar o convite mantém o papel. Na primeira entrada, a pessoa vê o que a organização passa a ver dos cursos e certificados dela e decide se mostra.
+**Convidar quem foi cadastrado sem acesso, com o papel:** em **Pessoas e papéis**, aba **Pessoas**, marque as pessoas (ou use a ação da linha) e escolha **Convidar**. A confirmação traz **Papel ao aceitar**: o padrão de membro ou um papel que você pode conceder. **Gestor da Unidade** vale na unidade do cadastro de cada pessoa (o chefe da Tropa X vira gestor da Tropa X). Quem está sem unidade no cadastro fica de fora do lote, com o motivo, e os demais seguem. A lista mostra "Ao aceitar: &lt;papel&gt;", e reenviar ou renovar o convite mantém o papel. Na primeira entrada, a pessoa vê o que a organização passa a ver dos cursos e certificados dela e decide se mostra.
 
 **Convidar de novo quem recusou:** quem recusou o convite, ou teve o acesso retirado, aparece na lista com a situação **Acesso retirado**. Para convidar outra vez, marque a pessoa e escolha **Convidar**, ou marque várias e use a ação em lote. Na ação em lote, quem já usa o Katatu fica de fora, com o motivo, e os demais recebem o convite. Quem recebeu **Não reconheço** fica 30 dias sem receber convite desse e-mail; o bloqueio não vale para quem só recusou. Quem é gestor sem permissão para convidar não convida quem recusou.
 
-**Papel previsto, antes do convite:** para deixar o papel definido sem mandar e-mail ainda, marque os cadastros sem acesso e escolha **Definir papel previsto** (ou edite o cadastro e preencha **Papel previsto**). Ninguém recebe o papel nesse momento; a lista mostra "Previsto: <papel>". Quando você convidar, o **Papel ao aceitar** já vem com o previsto de cada pessoa, e escolher outro papel na confirmação vale para todos os selecionados. Papel de gestão exige unidade no cadastro.
+**Papel previsto, antes do convite:** para deixar o papel definido sem mandar e-mail ainda, marque os cadastros sem acesso e escolha **Definir papel previsto** (ou edite o cadastro e preencha **Papel previsto**). Ninguém recebe o papel nesse momento; a lista mostra "Previsto: &lt;papel&gt;". Quando você convidar, o **Papel ao aceitar** já vem com o previsto de cada pessoa, e escolher outro papel na confirmação vale para todos os selecionados. Papel de gestão exige unidade no cadastro.
 
 A unidade e o cargo são procurados pelo nome exato. Se você cadastra só na sua unidade, a coluna Unidade é obrigatória, e vale a sua unidade ou as que estão abaixo dela.
 
@@ -348,6 +350,7 @@ As campanhas de avaliação (90º, 180º e 360º) só são disparadas dentro de 
 
 ## Passo a passo
 
+:::passos
 1. **Desenhar unidades e organograma (`Estrutura`):**
    - Crie unidades em qualquer profundidade (`unidades_fecho`) ou importe planilhas `CSV/XLSX` e imagens/PDFs de organograma pela **Ingestão Assistida** (tudo entra como **A confirmar**).
    - Configure o **Piso mínimo de agregação** (padrão: `3` ocupantes, mínimo irredutível: `2`): abaixo desse número, painéis agregados e campanhas 90º/180º/360º ocultam quebras nominais, incidentes críticos, amortecedores e nomes em Faixa 3.
@@ -358,15 +361,18 @@ As campanhas de avaliação (90º, 180º e 360º) só são disparadas dentro de 
 3. **Publicar vagas e integrar canais** (em *Vagas*, pelo botão **Vagas no site**):
    - Gere versões do *Perfil da Vaga* adaptadas aos 5 estilos e 5 canais (sempre sobre a projeção pública fechada que nunca vaza campos internos da Matriz Situada).
    - Ative o mural incorporável ou publique direto no **WordPress** via REST API nativa (`wp/v2`) com *Application Password*, sem instalar plugin no site. Veja a conexão abaixo.
+:::
 
 ### Conectar o WordPress da organização
 
 Quem administra a organização conecta o WordPress em **Vagas no site**, na seção **WordPress**.
 
+:::passos
 1. Informe o endereço do site (precisa ser HTTPS) e o usuário que vai publicar as vagas.
 2. Crie uma senha de aplicativo no WordPress, em **Usuários > Perfil > Senhas de aplicativo**, e cole-a no campo de senha do Katatu.
 3. Escolha o tipo de post (o padrão é `posts`) e, se quiser, a categoria, pelo número dela no WordPress.
 4. Ao salvar, o Katatu confere a conexão no site antes de gravar. A senha fica guardada de forma protegida: depois de salva, ninguém consegue vê-la de novo na tela.
+:::
 
 **Trocar o site, trocar o usuário ou desligar e conectar outro site** é uma troca de destino e exige cuidado:
 
@@ -375,12 +381,15 @@ Quem administra a organização conecta o WordPress em **Vagas no site**, na se�
 - Os posts que já estão no site antigo continuam lá. A senha nova nunca vai para o site antigo.
 
 **Dica:** se a conexão não for conferida, a vaga não é publicada e o app mostra o motivo. Não há um post "fantasma" no site.
+
+:::passos
 4. **Acompanhar o Katatu Mapa (`/mapa`):**
    - Veja cada cargo com a cobertura de sucessão, a sobrecarga e a última avaliação, somados **por unidade**. Você vê números consolidados, sem nomes. Unidades com menos de 3 pessoas entram na soma da unidade de cima. Na linha de cada unidade, as áreas somadas aparecem uma vez cada, sem nomes repetidos. A exportação em PDF, XLSX ou CSV segue o mesmo nível, sem nomes.
 5. **Governança LGPD (`/governanca`, em Configurações da Organização):**
    - **Controlador dos dados pessoais:** informe o endereço completo e o canal de atendimento ao titular, que são obrigatórios. O encarregado de dados (DPO), com nome, e-mail e telefone, é opcional. Os dados passam a valer para as pessoas da organização ao salvar, e cada mudança fica registrada na auditoria.
    - **Termos e Política da organização:** publique a versão de cada documento. Quando uma versão nova muda o conteúdo, as pessoas da organização aceitam de novo no acesso seguinte. Uma versão pode ser marcada como correção, que não pede novo aceite. Quem publica vê quem ainda não aceitou.
    - **Prazos de retenção:** a organização não configura prazos. Eles são iguais para todas as organizações da plataforma e definidos pela Administração do Serviço.
+:::
 
-![Tela de Estrutura Organizacional e Organograma em desktop](../assets/capturas/manual-06-estrutura-desktop.png)
-![Tela de Assistência e Ingestão Multimodal em desktop](../assets/capturas/manual-07-assistencia-desktop.png)
+![Tela de Estrutura Organizacional e Organograma em desktop](/assets/capturas/manual-06-estrutura-desktop.png)
+![Tela de Assistência e Ingestão Multimodal em desktop](/assets/capturas/manual-07-assistencia-desktop.png)

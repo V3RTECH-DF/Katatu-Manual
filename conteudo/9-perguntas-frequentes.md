@@ -1,10 +1,10 @@
 ---
-title: Perguntas Frequentes
-nav_order: 10
-permalink: /9-perguntas-frequentes/
+title: Perguntas Frequentes (FAQ)
+sidebar:
+  label: Perguntas Frequentes
+tema: consulta
+ordem: 2
 ---
-
-# Perguntas Frequentes (FAQ)
 
 ## 1. Por que uma pessoa com várias competências nível 3 ficou na Faixa 3 do *Katatu Fit*?
 Porque o Katatu **não usa média compensatória**. Se uma competência essencial da função exige Piso `2` no Dia 1 e a evidência observada foi `1` (`delta_piso = -1`), uma nota máxima em outra competência não esconde essa lacuna. A pessoa entra na **Faixa 3**, indicando que ela pode assumir a função **desde que** a organização cadastre o amortecedor, o responsável e o prazo para cobrir aquela competência nos primeiros 90 dias.

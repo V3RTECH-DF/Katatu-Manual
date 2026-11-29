@@ -1,10 +1,13 @@
 ---
-title: 1. Avaliado ou Colaborador
-nav_order: 2
-permalink: /1-avaliado-colaborador/
+title: 1. Avaliado ou Colaborador — Entrar por convite, Questionário de perfil e
+  Meus dados e formação
+sidebar:
+  label: Avaliado ou Colaborador
+tema: participar
+ordem: 1
+papeis:
+  - colaborador
 ---
-
-# 1. Avaliado ou Colaborador — Entrar por convite, Questionário de perfil e Meus dados e formação
 
 **Primeiro acesso?** Comece por [Recebi um convite: primeiros passos](/primeiros-passos/), com as telas de cada etapa, do botão **Criar a minha conta** do e-mail até a conclusão do questionário.
 
@@ -20,6 +23,7 @@ O segundo passo, com código por e-mail ou com aplicativo autenticador, vale só
 
 ## Passo a passo
 
+:::passos
 1. Abra o convite recebido por e-mail, no celular ou no computador. Se o e-mail trouxer o botão **Criar a minha conta**, crie a sua conta com nome e senha, como descrito em [Recebi um convite: primeiros passos](/primeiros-passos/#2-criar-a-sua-conta-pelo-link-do-convite). Se ele não trouxer o botão, entre pelo código por e-mail.
 2. Na etapa **Sua trajetória**, escreva, fale ou envie o seu currículo (PDF com texto, Word `.docx`, `.txt` ou `.md`, até 10 MB). Se você já tem trajetória em **Meu Perfil › Trajetória**, ela aparece em **No seu perfil**, e você ajusta ali mesmo. **Continuar para as perguntas** já guarda o que estiver escrito.
    - Tudo o que o assistente extrair do seu arquivo aparece destacado com o selo **A confirmar**. Revise cada linha antes de tocar em **Confirmar dados**.
@@ -30,9 +34,10 @@ O segundo passo, com código por e-mail ou com aplicativo autenticador, vale só
    - Se você tocar em **Confirmar e seguir** com um texto falado ainda não usado, o app pergunta se você quer **usar** ou **descartar** esse texto; nada se perde sem a sua decisão.
 4. Ao concluir o questionário, acesse **Meu Retrato de Atuação** para consultar e exportar em `PDF` sua devolutiva construtiva (pontos de força observados e recomendações práticas de desenvolvimento, sem rótulos de "aprovado/reprovado" nem comparação com terceiros).
 5. Seus dados civis ficam na aba **Meus dados e formação** do **Meu Perfil**. O currículo, os cursos e certificados e a sua trajetória ficam na aba **Trajetória** (veja as seções abaixo).
+:::
 
-![Fluxo de convite e questionário de perfil na Camada 0 em desktop](../assets/capturas/manual-02-coleta-desktop.png)
-![Fluxo de convite e questionário de perfil na Camada 0 no celular (375px)](../assets/capturas/manual-02-coleta-mobile.png)
+![Fluxo de convite e questionário de perfil na Camada 0 em desktop](/assets/capturas/manual-02-coleta-desktop.png)
+![Fluxo de convite e questionário de perfil na Camada 0 no celular (375px)](/assets/capturas/manual-02-coleta-mobile.png)
 
 ### Aceitar os Termos de Uso e a Política de Privacidade
 
@@ -141,8 +146,10 @@ Quando uma organização convida você, o convite aparece com três escolhas:
 
 Para entrar no Katatu com outro e-mail, vá em **Meu Perfil**, aba **Conta**, seção **E-mail de acesso**. Ela mostra o e-mail que você usa hoje. A troca só vale quando você prova, ao mesmo tempo, que tem acesso ao e-mail de hoje e ao e-mail novo. Por isso são dois passos:
 
+:::passos
 1. **Peça a troca.** Digite o e-mail novo e toque em **Enviar link ao e-mail atual**. O app pede a confirmação do segundo passo (o código do aplicativo autenticador, a passkey ou o código por e-mail). Um e-mail com um link chega ao seu e-mail **de hoje**, nunca ao novo. Enquanto você não abre o link, nada muda e a seção mostra o pedido pendente. Você pode cancelá-lo ou pedir de novo com outro e-mail; um pedido novo substitui o anterior.
 2. **Abra o link e digite o código.** Na página que o link abre, o app mostra o e-mail novo. Toque em **Enviar código ao novo e-mail**; um código de 6 dígitos chega lá. Digite o código e toque em **Confirmar a troca**. O código vale 15 minutos e pode ser pedido de novo. Cinco códigos errados cancelam o pedido, e você precisa pedir a troca outra vez.
+:::
 
 **Quando vale:** a partir da confirmação, você entra pelo e-mail novo, e o antigo deixa de entrar. As suas organizações, os seus papéis e os seus dados e a sua formação ficam como estavam. Os outros aparelhos em que você estava entrando são desconectados (aquele em que você confirmou continua). O e-mail novo recebe um aviso de que passou a ser o de acesso. Passkeys e aplicativo autenticador continuam valendo.
 
