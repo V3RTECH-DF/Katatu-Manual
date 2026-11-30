@@ -11,10 +11,8 @@ do truenas-v3rtech (motor Starlight), que lê este repositório a cada 2 minutos
 Publicar: commit no `main`, `git push` e `tools/manuais.sh publicar katatu` (repositório `v3rtech-scripts`).
 Detalhes: `v3rtech-infra/docs/v3rtech-manuais.md`. Não há mais GitHub Pages.
 
-## Pastas `docs/` e `assets/` (cópia legada, temporária)
+## O app usa esta mesma fonte
 
-O app do Katatu (Katatu-Code: `Dockerfile`, `Projeto/bin/publicar-katatu.sh` e o leitor do manual dentro do app)
-ainda lê os capítulos de `docs/` e as imagens de `assets/`, com o formato antigo (frontmatter `permalink`/`nav_order`).
-Estas pastas são a **cópia congelada** de antes da migração para o Starlight (741c923) e **não alimentam o site**.
-A fonte do site é `conteudo/` e `publico/`. Enquanto o app não passar a ler `conteudo/` e `publico/assets/`,
-mudanças de texto precisam ir nas duas, ou o app adaptar-se e estas pastas serem removidas.
+O app do Katatu mostra o manual dentro de si a partir de `conteudo/` e das imagens de `publico/assets/`
+(Katatu-Code#259, desde a 1.6.2): a publicação do app (`Projeto/bin/publicar-katatu.sh`) leva as duas pastas
+para dentro da imagem. Texto novo entra só aqui; não há mais cópia no formato antigo.
